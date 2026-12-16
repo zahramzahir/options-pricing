@@ -18,7 +18,7 @@ Historical Barclays (`BARC.L`) share-price data is obtained from Yahoo Finance u
 | `02_black_scholes.R` | Black–Scholes pricing model |
 | `03_monte_carlo.R` | Monte Carlo pricing model |
 | `04_binomial_tree.R` | Binomial tree pricing model |
-| `report.md` | Project methodology, assumptions and findings |
+| `report.pdf` | Project methodology, assumptions and findings |
 
 ## Tools and Packages
 
